@@ -1,0 +1,14 @@
+# Protocol Library
+
+`wireforge init <dir> --protocol <name>` copies the model of a published protocol. Each model is written from the public documents of the protocol and checked byte for byte against an independent implementation. Every model has a README with its source and what it covers and does not cover ([protocols/](https://github.com/oguzhankynk/wireforge/blob/master/protocols)).
+
+| Protocol | Covers | Checked against |
+|----------|--------|-----------------|
+| `modbus_rtu` | Read holding registers, write single register, exceptions, CRC-16/MODBUS | pymodbus |
+| `modbus_tcp` | The MBAP header with a length | vectors of the specification |
+| `crsf` | Frame, HEARTBEAT, BATTERY_SENSOR, LINK_STATISTICS | crsf-parser |
+| `j1939` | Identifier word, EEC1, CCVS, ET1 | cantools |
+| `mavlink1` | Frame, HEARTBEAT, ATTITUDE, GLOBAL_POSITION_INT, COMMAND_LONG | pymavlink |
+| `ubx` | Frame, ACK-ACK, ACK-NAK, CFG-RATE, NAV-PVT, MON-VER | pyubx2 |
+
+Details: [docs/GUIDE.md, "Published protocols"](https://github.com/oguzhankynk/wireforge/blob/master/docs/GUIDE.md#published-protocols).
