@@ -21,7 +21,7 @@ Change the names, fields and limits in `demo/project.yaml` to match your protoco
 Starting from a published protocol instead: `wireforge init gps --protocol ubx` (see [[Protocol Library]]).
 
 ## Next
-- Full walkthrough: [docs/GUIDE.md](https://github.com/oguzhankynk/wireforge/blob/master/docs/GUIDE.md)
-- All commands and the Python API: [docs/CLI.md](https://github.com/oguzhankynk/wireforge/blob/master/docs/CLI.md)
-- Definition format: [docs/SCHEMA_SPEC.md](https://github.com/oguzhankynk/wireforge/blob/master/docs/SCHEMA_SPEC.md)
-- What gets generated: [docs/CODEGEN.md](https://github.com/oguzhankynk/wireforge/blob/master/docs/CODEGEN.md)
+- Full walkthrough: [docs/GUIDE.md](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/docs/GUIDE.md)
+- All commands and the Python API: [docs/CLI.md](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/docs/CLI.md)
+- Definition format: [docs/SCHEMA_SPEC.md](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/docs/SCHEMA_SPEC.md)
+- What gets generated: [docs/CODEGEN.md](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/docs/CODEGEN.md)

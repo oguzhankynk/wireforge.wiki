@@ -11,4 +11,4 @@ The wire format is the one you describe: generated code never adds bytes, and it
 - [[Integrations]]: GitHub Action, Wireshark dissector, MCP server, web UI
 - [[FAQ]]: license, supported languages, common problems
 
-The technical reference lives in the repository: [docs/](https://github.com/oguzhankynk/wireforge/blob/master/docs/GUIDE.md).
+The technical reference lives in the repository: [docs/](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/docs/GUIDE.md).

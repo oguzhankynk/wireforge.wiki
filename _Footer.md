@@ -1,1 +1,1 @@
-[Issues](https://github.com/oguzhankynk/wireforge/issues) · License: MIT runtime, BUSL-1.1 otherwise ([LICENSE](https://github.com/oguzhankynk/wireforge/blob/master/LICENSE)) · Commercial licensing: kaynak.oguzhan0@gmail.com
+[Issues](https://github.com/oguzhankynk/wireforge/issues) · License: MIT runtime, BUSL-1.1 otherwise ([LICENSE](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/LICENSE)) · Commercial licensing: kaynak.oguzhan0@gmail.com
