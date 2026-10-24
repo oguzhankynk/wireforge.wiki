@@ -3,7 +3,7 @@
 **WireForge**
 
 - [[Home]]
-- [Tutorial](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/docs/tutorial/README.md)
+- [Tutorial](https://github.com/oguzhankynk/wireforge/blob/v0.4.0/docs/tutorial/README.md)
 - [[Getting Started]]
 - [[Protocol Library]]
 - [[Importing]]

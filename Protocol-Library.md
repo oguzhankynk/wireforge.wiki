@@ -1,6 +1,6 @@
 # Protocol Library
 
-`wireforge init <dir> --protocol <name>` copies the model of a published protocol. Each model is written from the public documents of the protocol and checked byte for byte against an independent implementation. Every model has a README with its source and what it covers and does not cover ([protocols/](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/protocols)).
+`wireforge init <dir> --protocol <name>` copies the model of a published protocol. Each model is written from the public documents of the protocol and checked byte for byte against an independent implementation. Every model has a README with its source and what it covers and does not cover ([protocols/](https://github.com/oguzhankynk/wireforge/blob/v0.4.0/protocols)).
 
 | Protocol | Covers | Checked against |
 |----------|--------|-----------------|
@@ -12,4 +12,6 @@
 | `mavlink2` | Frame with the 24-bit id, payloads without trailing zero bytes, HEARTBEAT, GPS_RAW_INT and COMMAND_ACK with extensions, ATTITUDE, GLOBAL_POSITION_INT, COMMAND_LONG; a Lua checksum hook for Wireshark | pymavlink |
 | `ubx` | Frame, ACK-ACK, ACK-NAK, CFG-RATE, NAV-PVT, MON-VER | pyubx2 |
 
-Details: [docs/GUIDE.md, "Published protocols"](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/docs/GUIDE.md#published-protocols).
+For the whole MAVLink message set of a dialect, see [[Importing]] (`wireforge import-mavlink`).
+
+Details: [docs/GUIDE.md, "Published protocols"](https://github.com/oguzhankynk/wireforge/blob/v0.4.0/docs/GUIDE.md#published-protocols).

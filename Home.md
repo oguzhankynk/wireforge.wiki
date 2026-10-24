@@ -6,15 +6,15 @@ Schema-driven wire-format toolkit for C++17 and C99. Describe binary messages in
 
 The wire format is the one you describe: generated code never adds bytes, and it uses only pre-allocated storage (no heap, no exceptions, no RTTI required).
 
-[![WireForge in one minute (video)](https://raw.githubusercontent.com/oguzhankynk/wireforge/v0.3.0/docs/images/video-cover.png)](https://youtu.be/o5CbrNqxPiI)
+[![WireForge in one minute (video)](https://raw.githubusercontent.com/oguzhankynk/wireforge/v0.4.0/docs/images/video-cover.png)](https://youtu.be/o5CbrNqxPiI)
 
 ## Where to go
-- [Tutorial](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/docs/tutorial/README.md): ten chapters around one MAVLink 2 drone link, from the model to a vehicle that talks to pymavlink, tests, CI, Wireshark and AI agents
+- [Tutorial](https://github.com/oguzhankynk/wireforge/blob/v0.4.0/docs/tutorial/README.md): ten chapters around one MAVLink 2 drone link, from the model to a vehicle that talks to pymavlink, tests, CI, Wireshark and AI agents
 - [[Getting Started]]: install, first project, first generated code
 - [[Protocol Library]]: ready-made models (Modbus, CRSF, J1939, MAVLink 1 and 2, UBX) and what each was checked against
 - [[Importing]]: CSV/Excel ICDs, C headers, CAN databases (DBC)
 - [[Integrations]]: GitHub Action, Wireshark dissector, MCP server, web UI
 - [[FAQ]]: license, supported languages, common problems
-- [How it compares](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/docs/COMPARISON.md): protobuf, nanopb, Kaitai Struct, mavgen, cantools
+- [How it compares](https://github.com/oguzhankynk/wireforge/blob/v0.4.0/docs/COMPARISON.md): protobuf, nanopb, Kaitai Struct, mavgen, cantools
 
-The technical reference lives in the repository: [docs/](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/docs/GUIDE.md).
+The technical reference lives in the repository: [docs/](https://github.com/oguzhankynk/wireforge/blob/v0.4.0/docs/GUIDE.md).
