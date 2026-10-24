@@ -6,4 +6,4 @@ WireForge can start from an existing description instead of YAML:
 - **C headers**: structs become messages
 - **CAN databases**: `wireforge import-dbc` (signals, factors and offsets, value tables as enums)
 
-Install the extra with `pip install "wireforge[import]"`. Formats, options and limits: [docs/IMPORT.md](https://github.com/oguzhankynk/wireforge/blob/v0.2.1/docs/IMPORT.md).
+Install the extra with `pip install "wireforge[import]"`. Formats, options and limits: [docs/IMPORT.md](https://github.com/oguzhankynk/wireforge/blob/v0.3.0/docs/IMPORT.md).
