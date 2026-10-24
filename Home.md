@@ -1,3 +1,5 @@
+<img src="images/logo.png" alt="" width="96">
+
 # WireForge
 
 Schema-driven wire-format toolkit for C++17 and C99. Describe binary messages in YAML (by hand, in the web UI, through the CLI or an AI agent) and generate allocation-free serializers, validators, framers and dispatchers, together with a GoogleTest project that proves them against a reference codec and gates the generated code at 100 % line, branch and function coverage.
