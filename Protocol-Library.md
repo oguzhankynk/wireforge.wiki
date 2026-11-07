@@ -1,6 +1,6 @@
 # Protocol Library
 
-`wireforge init <dir> --protocol <name>` copies the model of a published protocol. Each model is written from the public documents of the protocol and checked byte for byte against an independent implementation. Every model has a README with its source and what it covers and does not cover ([protocols/](https://github.com/oguzhankynk/wireforge/blob/v0.4.2/protocols)).
+`wireforge init <dir> --protocol <name>` copies the model of a published protocol. Each model is written from the public documents of the protocol and checked byte for byte against an independent implementation. Every model has a README with its source and what it covers and does not cover ([protocols/](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/protocols)).
 
 | Protocol | Covers | Checked against |
 |----------|--------|-----------------|
@@ -14,4 +14,4 @@
 
 For the whole MAVLink message set of a dialect, see [[Importing]] (`wireforge import-mavlink`).
 
-Details: [docs/GUIDE.md, "Published protocols"](https://github.com/oguzhankynk/wireforge/blob/v0.4.2/docs/GUIDE.md#published-protocols).
+Details: [docs/GUIDE.md, "Published protocols"](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/docs/GUIDE.md#published-protocols).
