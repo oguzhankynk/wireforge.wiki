@@ -1,6 +1,6 @@
 # Getting Started
 
-The [tutorial](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/docs/tutorial/README.md) goes further: the web UI, the code in an application (C++, C and Rust), a microcontroller and a real STM32 board, a system of several units, ArduPilot's simulator, tests, CI, Wireshark and AI agents, around one MAVLink 2 example.
+The [tutorial](https://github.com/oguzhankynk/wireforge/blob/v0.5.1/docs/tutorial/README.md) goes further: the web UI, the code in an application (C++, C and Rust), a microcontroller and a real STM32 board, a system of several units, ArduPilot's simulator, tests, CI, Wireshark and AI agents, around one MAVLink 2 example.
 
 ## Install
 Python 3.10 to 3.13:
@@ -23,7 +23,7 @@ Change the names, fields and limits in `demo/project.yaml` to match your protoco
 Starting from a published protocol instead: `wireforge init gps --protocol ubx` (see [[Protocol Library]]).
 
 ## Next
-- Full walkthrough: [docs/GUIDE.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/docs/GUIDE.md)
-- All commands and the Python API: [docs/CLI.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/docs/CLI.md)
-- Definition format: [docs/SCHEMA_SPEC.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/docs/SCHEMA_SPEC.md)
-- What gets generated: [docs/CODEGEN.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.0/docs/CODEGEN.md)
+- Full walkthrough: [docs/GUIDE.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.1/docs/GUIDE.md)
+- All commands and the Python API: [docs/CLI.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.1/docs/CLI.md)
+- Definition format: [docs/SCHEMA_SPEC.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.1/docs/SCHEMA_SPEC.md)
+- What gets generated: [docs/CODEGEN.md](https://github.com/oguzhankynk/wireforge/blob/v0.5.1/docs/CODEGEN.md)
